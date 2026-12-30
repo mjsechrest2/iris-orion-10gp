@@ -16,7 +16,7 @@
   ],
   "populated_cells": 447,
   "real_native_gp": 10.299,
-  "total_pyramid_mb": 254.6,
+  "total_pyramid_mb": 260.9,
   "max_level": 17,
   "tile_size": 512,
   "format": "webp",
@@ -25,12 +25,15 @@
   "total_blk0_gb": 157.11,
   "avg_cell_coverage_pct": 94.34,
   "cells_ge_99_9_pct": 387,
-  "pipeline_version": "v7",
+  "pipeline_version": "v8",
   "lossless_nebula_cells": 45,
   "lossless_l17_tiles": 4080,
   "lsqr_global_pedestal": true,
   "quarantined_gap_fills": 8,
-  "outer_star_boxes_healed": 20691,
+  "outer_star_boxes_healed": 20939,
   "outer_pad_tiles_zeroed": 2836,
-  "large_star_core_hole_px_healed": 23040
+  "large_star_core_hole_px_healed": 23040,
+  "nebula_cyan_craters_healed": 514,
+  "nebula_dead_pixel_px_healed": 117128,
+  "outer_wall_slivers_healed": 248
 }
