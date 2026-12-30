@@ -16,7 +16,7 @@
   ],
   "populated_cells": 447,
   "real_native_gp": 10.299,
-  "total_pyramid_mb": 274.0,
+  "total_pyramid_mb": 273.9,
   "max_level": 17,
   "tile_size": 512,
   "format": "webp",
@@ -30,6 +30,6 @@
   "lossless_l17_tiles": 4080,
   "lsqr_global_pedestal": true,
   "quarantined_gap_fills": 8,
-  "outer_star_boxes_healed": 13270,
+  "outer_star_boxes_healed": 13453,
   "outer_pad_tiles_zeroed": 2836
 }
