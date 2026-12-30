@@ -1,0 +1,28 @@
+{
+  "name": "Orion Nebula Complex (M42 / M43 / Running Man)",
+  "projection": "083m06 (CRVAL 83.0769\u00b0, -5.8868\u00b0, 0.0550\u2033/px)",
+  "pids": [
+    "1083",
+    "1028"
+  ],
+  "filters": [
+    "F062",
+    "F146",
+    "F213"
+  ],
+  "canvas_px": [
+    105600,
+    105600
+  ],
+  "populated_cells": 447,
+  "real_native_gp": 10.299,
+  "total_pyramid_mb": 50.7,
+  "max_level": 17,
+  "tile_size": 512,
+  "format": "webp",
+  "exact_nonempty_gp": 9.716,
+  "total_visits_coadded": 2113,
+  "total_blk0_gb": 157.11,
+  "avg_cell_coverage_pct": 94.34,
+  "cells_ge_99_9_pct": 387
+}
